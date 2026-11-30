@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Intern Registration Form-Moazzam</title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link rel="stylesheet" href="./style.css">
+	</head>
+
+	<body>
+		<nav class="top-nav">
+			<span>Bloomrix Careers</span>
+			<a href="#registration-form" class="nav-link">Apply Now</a>
+		</nav>
+		<header>
+			<h1>Intern Registration Form-Moazzam Ali</h1>
+			<p class="header-intro">
+				Bloomrix is hiring "Software Developer Interns". This is a 4 months autumn
+				internship program. Interns will be able to get hands on experience on
+				real projects and enhance their skills and knowledge under the experience
+				mentorships of senior developers. Interns are requested to read the terms
+				and conditions and then fill the registration form. The last deadline for
+				registration is 30th Nov, 2026. So Hurry up!. Don't lose this opportunity.
+			</p>
+			<div class="header-botom-line"></div>
+		</header>
+		
+		<main>
+			<section class="program-card">
+
+				<span class="status-badge">Applications Open
+					<span class="green-dot"></span>
+					<span class="white-dot"></span>
+				</span>
+				<h2>Program Overview</h2>
+				<p>Duration: 4 Months (Autumn) | Role: Software Developer Intern</p>
+				
+
+  		</section>
+
+			<section class="two-col-section clear-fix" aria-label="Program Highlights and Eligibility">
+				<div class="col-box">
+					<h3>What You Will Build</h3>
+					<p>
+						Contribute to live web features, practice clean Git workflows, and ship
+						real components with guidance from senior engineers.
+					</p>
+				</div>
+
+				<div class="col-box">
+					<h3>Who Should Apply</h3>
+					<p>
+						Students and recent graduates with foundational HTML, CSS, and JavaScript
+						skills ready to commit to a 4-month autumn schedule.
+					</p>
+				</div>
+			</section>
+		</main>
+
+		<form action="#" method="POST" id="registration-form">
+				<h2>Registration Form</h2>
+
+				<!---------------------Personal Information Section---------------------->
+				<fieldset id="personal-info-sec">
+					<legend>Personal Information</legend>
+					<label for="full-name">Full Name</label>
+					<input
+						type="text"
+						id="full-name"
+						name="full_name"
+						placeholder="Your name"
+						autocomplete="name"
+						size="30"
+						required/>
+
+					<label for="email">Email</label>
+					<input
+						type="email"
+						id="email"
+						name="email"
+						placeholder="example@email.com"
+						autocomplete="email"
+						required/>
+
+					<label for="password">Password</label>
+					<input type="password" id="password" name="password" />
+
+					<label for="phone">Phone No</label>
+					<input
+						type="tel"
+						id="phone"
+						name="phone"
+						placeholder="xxxx-xxxxxxx"
+						autocomplete="tel"
+						required
+						title="Format: 03xx-xxxxxxx"
+						pattern="03[0-9]{2}-[0-9]{7}"/>
+
+					<label for="dob">Date of Birth</label>
+					<input type="date" id="dob" name="dob" />
+			
+				</fieldset>
+<!---------------------Internship preferences Section---------------------->
+				<fieldset id="preferences-sec">
+					<legend>Internship Preferences</legend>
+					<label for="interview-time">Interview Time</label>
+					<input type="time" id="interview-time" name="interview_time" />
+
+					<label for="training-month">Training Month</label>
+					<input
+						type="month"
+						id="training-month"
+						name="training_month"
+						min="2026-08"
+						max="2026-12"/>
+
+					<label for="training-week">Training Week</label>
+					<input type="week" id="training-week" name="training_week" />
+					
+
+					<label for="fav-color">Favourite Color</label>
+					<input type="color" id="fav-color" name="fav_color" />
+					
+
+					<label for="search">Search</label>
+					<input type="search" id="search" name="search" placeholder="Enter search query" disabled/>
+					
+				</fieldset>
+<!---------------------Skills & Portfolio Section---------------------->
+				<fieldset id="skills-sec">
+					<legend>Skills & Portfolio</legend>
+
+					<label for="portfolio-link">Portfolio Link</label>
+					<input
+						type="url"
+						id="portfolio-link"
+						name="portfolio_link"
+						placeholder="https://www.portfolio.com"/>
+
+					<label for="skills-range">Skills Range</label>
+					<input
+						type="range"
+						id="skills-range"
+						name="skills_range"
+						min="0"
+						max="100"
+						step="5"
+						value="40"/>
+
+					<div class="checkbox-div">
+						<p>Select languages you speak:</p>
+						<label for="lang-en">English</label>
+						<input type="checkbox" id="lang-en" name="languages" value="english" />
+
+						<label for="lang-ur">Urdu</label>
+						<input type="checkbox" id="lang-ur" name="languages" value="urdu" checked/>
+
+						<label for="lang-ar">Arabic</label>
+						<input type="checkbox" id="lang-ar" name="languages" value="arabic" />
+
+						<label for="lang-pun">Punjabi</label>
+						<input
+							type="checkbox"
+							id="lang-pun"
+							name="languages"
+							value="punjabi"/>
+					</div>	
+					<label for="resume">Upload Resume</label>
+					<input
+						type="file"
+						id="resume"
+						name="resume"
+						accept=".pdf, .docx"
+						required/>
+
+				</fieldset>
+<!---------------------Position & Terms Section---------------------->			
+				<fieldset id="terms-sec">
+
+					<legend>Position & Terms</legend>
+						<label for="position">Select your position</label>
+						<select id="position" name="position">
+							<optgroup label="Software Development">
+								<option value="frontend-intern">Frontend Development Intern</option>
+								<option value="backend-intern">Backend Development Intern</option>
+								<option value="fullstack-intern" selected>
+									FullStack Development Intern
+								</option>
+							</optgroup>
+
+							<optgroup label="Design & Marketing">
+								<option value="ui/ux-intern">UI/UX Design Intern</option>
+								<option value="marketing-intern">Digital Marketing Intern</option>
+							</optgroup></select>
+
+						<label for="milestone">Current Academic Milestone</label>
+						<select id="milestone" name="academic_milestone">
+							<optgroup label="Select Your Current Milestone">
+								<option value="undergrad-early">1st/2nd year student</option>
+								<option value="undergrad-junior">3rd year student</option>
+								<option value="undergrad-senior">Final year student</option>
+								<option value="graduate">Graduate</option>
+							</optgroup></select>
+
+						<label for="intro">Short intro</label>
+						<textarea
+							id="intro"
+							name="intro"
+							placeholder="Write your brief introduction."
+							rows="5"
+							cols="45"
+						></textarea>
+
+						<input type="checkbox" id="terms" name="terms" required />
+						<label for="terms">I agree to all the terms and conditions.</label>
+						
+						<div>
+							<button type="submit" value="submit" class="submit-btn btn">Submit</button>
+							<button type="reset" value="reset" class="reset-btn btn">Reset</button>
+						</div>
+						
+
+				</fieldset>
+				
+				
+			
+		</form>
+		
+		<!------------------------visibility demo section-------------------->
+		<section class="visibility-demo">
+
+			<div class="inline-block">
+				<div class="box-1"></div>
+			</div>
+			<div class="inline-block">
+				<div class="box-2"></div>
+			</div>
+		</section>
+		<!------------------------InternShip Course Table-------------------->
+		<section>
+			<h2>Internship Tracks Summary</h2>
+
+			<div class="table-div">
+					<table>
+					<caption>
+						Internship Courses Details
+					</caption>
+					<colgroup>
+						<col span="3" />
+					</colgroup>
+					<thead>
+						<tr id="table-headings">
+							<th>Feature</th>
+							<th>Frontend Development Path</th>
+							<th>Backend Development Path</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<th>Stack</th>
+							<td>React</td>
+							<td>Laravel, PHP</td>
+						</tr>
+
+						<tr>
+							<th>Primary Focus</th>
+							<td>User Interface and Experience</td>
+							<td>Server Logic & Database</td>
+						</tr>
+
+						<tr>
+							<th>Key Tasks</th>
+							<td>Building components, styling layouts</td>
+							<td>Writing server endpoints, managing data</td>
+						</tr>
+
+						<tr>
+							<th>Tools</th>
+							<td>JSX Hooks, React Router</td>
+							<td>Rest APIs, Strapi Headless CMS</td>
+						</tr>
+					</tbody>
+
+					<tfoot>
+						<tr>
+							<th>Duration</th>
+							<td>4 Months</td>
+							<td>4 Months</td>
+						</tr>
+					</tfoot>
+				</table>
+
+			</div>
+		</section>
+
+		<footer>
+
+			<div class="home-icon-box">
+				<a href="#" aria-label="Back to Top">
+					<img src="./home.png" alt="home icon" class="home-icon">
+				</a>
+				
+			</div>
+			
+		</footer>
+	</body>
+</html>
